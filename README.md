@@ -14,12 +14,12 @@ This repository contains my SQL internship project analyzing an e-commerce datas
 │   ├── products.xlsx
 │   ├── sellers.xlsx
 │   └── geolocation.csv          # ~1,000,163 rows (58.44 MB)
-├── notebooks/
-│   └── SQL_Internship_Project.ipynb
 ├── docs/
 │   ├── schema.pdf               # Table relationships and schema notes
-│   └── er_diagram.svg           # Entity-relationship diagram
-└── README.md
+├── notebooks/
+│   └── Python_EDA.ipynb     
+│   ├── SQL_QA.ipynb 
+└──  README.md
 ```
 
 ## Questions Answered in the Notebook
