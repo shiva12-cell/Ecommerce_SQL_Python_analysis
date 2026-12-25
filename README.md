@@ -1,26 +1,27 @@
 # E-Commerce SQL and Python Analysis
 
-This repository contains my SQL internship project analyzing an e-commerce dataset using BigQuery SQL inside a Google Colab notebook. It covers basic, intermediate, and advanced analytical queries across customers, orders, order items, payments, products, sellers, and geolocation data.
+This repository contains my SQL internship project analyzing a multi-table e-commerce dataset using BigQuery SQL inside Google Colab and Python exploratory data analysis. It covers basic, intermediate, and advanced analytical queries across customers, orders, order items, payments, products, sellers, and geolocation data.
 
 ## Project Structure
 
-```
+```text
 .
-├── data/
+├── data_file/
 │   ├── customers.xlsx
 │   ├── orders.xlsx
 │   ├── order_items.xlsx
 │   ├── payments.xlsx
 │   ├── products.xlsx
-│   ├── sellers.xlsx
-│   └── geolocation.csv          # ~1,000,163 rows (58.44 MB)
+│   └── sellers.xlsx
 ├── docs/
-│   ├── schema.pdf               # Table relationships and schema notes
+│   └── schema.pdf               # Table relationships and schema notes
 ├── notebooks/
-│   └── Python_EDA.ipynb     
-│   ├── SQL_QA.ipynb 
-└──  README.md
+│   ├── Python_EDA.ipynb         # Python exploratory data analysis
+│   └── SQL_QA.ipynb             # SQL queries and saved outputs
+└── README.md
 ```
+
+> **Note on `geolocation.csv` (Full Dataset):** The `geolocation.csv` file (`~1,000,163` rows / `58.44 MB`) is not stored directly in this repository due to GitHub's file-size limits. You can download it (along with the complete dataset) from Google Drive: [Python-SQL Project Dataset](https://drive.google.com/drive/folders/1H78Zek7qYqz-zV5VOaHnVU2c6XAb4LLM)
 
 ## Questions Answered in the Notebook
 
